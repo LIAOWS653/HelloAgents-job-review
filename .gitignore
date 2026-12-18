@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 .idea/
+.vscode/
 # C extensions
 *.so
 
@@ -123,6 +124,15 @@ celerybeat.pid
 .env
 .env.local
 .env.*.local
+
+# 求职复盘本地 SQLite 数据库、WAL/SHM 缓存与运行数据
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
 
 # PyPI配置
 .pypirc
